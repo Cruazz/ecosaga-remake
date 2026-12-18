@@ -1,0 +1,58 @@
+import type { TradeOfferDef } from './types';
+
+export const TRADE_OFFERS: TradeOfferDef[] = [
+  {
+    id: 'trade_wood_to_stone',
+    giveItemId: 'wood',
+    giveQty: 5,
+    receiveItemId: 'stone',
+    receiveQty: 2,
+    unlockChapter: 'chapter-1',
+    label: '5 Wood → 2 Stone',
+  },
+  {
+    id: 'trade_stone_to_wood',
+    giveItemId: 'stone',
+    giveQty: 3,
+    receiveItemId: 'wood',
+    receiveQty: 4,
+    unlockChapter: 'chapter-1',
+    label: '3 Stone → 4 Wood',
+  },
+  {
+    id: 'trade_wood_to_sapling',
+    giveItemId: 'wood',
+    giveQty: 2,
+    receiveItemId: 'sapling',
+    receiveQty: 2,
+    unlockChapter: 'chapter-2',
+    label: '2 Wood → 2 Saplings',
+  },
+  {
+    id: 'trade_copper_to_coal',
+    giveItemId: 'copper_ore',
+    giveQty: 2,
+    receiveItemId: 'coal',
+    receiveQty: 2,
+    unlockChapter: 'chapter-2',
+    label: '2 Copper Ore → 2 Coal',
+  },
+  {
+    id: 'trade_waste_to_wood',
+    giveItemId: 'mixed_waste',
+    giveQty: 4,
+    receiveItemId: 'wood',
+    receiveQty: 3,
+    unlockChapter: 'chapter-3',
+    label: '4 Mixed Waste → 3 Wood',
+  },
+  {
+    id: 'trade_recycled_to_copper',
+    giveItemId: 'recycled_plastic',
+    giveQty: 3,
+    receiveItemId: 'copper_ingot',
+    receiveQty: 1,
+    unlockChapter: 'chapter-4',
+    label: '3 Recycled Polymer → 1 Copper Ingot',
+  },
+];

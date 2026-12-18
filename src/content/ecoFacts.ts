@@ -1,0 +1,136 @@
+import type { EcoFactDef } from './types';
+
+export const ECO_FACTS: EcoFactDef[] = [
+  {
+    id: 'fact_gather_wood',
+    triggerKey: 'gather:wood',
+    text: 'Mature forests lock carbon in wood and soil; replanting right away helps canopy recover.',
+    codexId: 'codex_forest_carbon',
+  },
+  {
+    id: 'fact_gather_stone',
+    triggerKey: 'gather:stone',
+    text: 'Durable stone and mineral tools last longer, reducing how often raw materials are extracted.',
+    codexId: 'codex_copper_recycling',
+  },
+  {
+    id: 'fact_trade_fenn',
+    triggerKey: 'trade:first',
+    text: 'Sharing surplus local materials reduces waste and cuts unnecessary extraction.',
+    codexId: 'codex_waste_hierarchy',
+  },
+  {
+    id: 'fact_smog_parry',
+    triggerKey: 'minigame:smog_parry',
+    text: 'Tiny PM2.5 soot particles from burning fuels can travel deep into lungs.',
+    codexId: 'codex_pm25_air',
+  },
+  {
+    id: 'fact_gather_copper',
+    triggerKey: 'gather:copper_ore',
+    text: 'Copper wiring carries clean solar power cleanly; recycling it uses ~85% less energy than mining.',
+    codexId: 'codex_copper_recycling',
+  },
+  {
+    id: 'fact_gather_coal',
+    triggerKey: 'gather:coal',
+    text: 'Coal combustion is a leading source of carbon dioxide and fine particulate soot.',
+    codexId: 'codex_coal_emissions',
+  },
+  {
+    id: 'fact_shadow_hunt',
+    triggerKey: 'minigame:shadow_hunt',
+    text: 'Good ventilation and dust control are essential for keeping enclosed mine air breathable.',
+    codexId: 'codex_indoor_ventilation',
+  },
+  {
+    id: 'fact_heat_control',
+    triggerKey: 'minigame:heat_control',
+    text: 'Steady furnace heat burns fuel more completely and cuts wasted energy and smoke.',
+    codexId: 'codex_combustion_efficiency',
+  },
+  {
+    id: 'fact_light_mirror',
+    triggerKey: 'minigame:light_mirror',
+    text: 'Solar photovoltaic cells convert sunlight directly into electricity using purified silicon.',
+    codexId: 'codex_solar_pv',
+  },
+  {
+    id: 'fact_wire_village',
+    triggerKey: 'minigame:wire_village',
+    text: 'Batteries store midday solar surplus so homes keep clean power after sunset.',
+    codexId: 'codex_grid_storage',
+  },
+  {
+    id: 'fact_air_station',
+    triggerKey: 'station:air_station',
+    text: 'Real air monitors measure PM2.5 and gases; this village gauge tracks game restoration.',
+    codexId: 'codex_air_monitoring',
+  },
+  {
+    id: 'fact_plant_sapling',
+    triggerKey: 'plant:first',
+    text: 'Planting a sapling where a tree stood stabilizes soil and prevents muddy runoff.',
+    codexId: 'codex_selective_harvest',
+  },
+  {
+    id: 'fact_greenhouse_suitability',
+    triggerKey: 'greenhouse:first',
+    text: 'Matching tree species to soil and moisture improves survival and speeds recovery.',
+    codexId: 'codex_right_tree_place',
+  },
+  {
+    id: 'fact_planting_rhythm',
+    triggerKey: 'minigame:planting_rhythm',
+    text: 'Seed banks preserve local genetic variety so restored woods handle heat and drought.',
+    codexId: 'codex_seed_banks',
+  },
+  {
+    id: 'fact_sanctuary_photo',
+    triggerKey: 'photo:wildlife',
+    text: 'Connected forest canopies and shrubs invite pollinators, birds, and mammals back.',
+    codexId: 'codex_wildlife_corridors',
+  },
+  {
+    id: 'fact_gather_waste',
+    triggerKey: 'gather:mixed_waste',
+    text: 'Unlined landfills leak methane gas into air and leachate runoff into nearby streams.',
+    codexId: 'codex_landfill_methane',
+  },
+  {
+    id: 'fact_sort_it_out',
+    triggerKey: 'minigame:sort_it_out',
+    text: 'Separating clean paper, glass, metal, and plastic stops one spoiled load from ruining batches.',
+    codexId: 'codex_sorting_contamination',
+  },
+  {
+    id: 'fact_craft_recycled',
+    triggerKey: 'craft:recycled',
+    text: 'Plastic loses strength each time it is melted, so cutting single-use demand matters most.',
+    codexId: 'codex_polymer_limits',
+  },
+  {
+    id: 'fact_filter_chain',
+    triggerKey: 'minigame:filter_chain',
+    text: 'Gravel, sand, and carbon filter debris and odors; real water plants also disinfect and test.',
+    codexId: 'codex_water_filtration_model',
+  },
+  {
+    id: 'fact_plastic_catch',
+    triggerKey: 'minigame:plastic_catch',
+    text: 'Cleaning shore plastics prevents bottles and nets from breaking into microplastics at sea.',
+    codexId: 'codex_microplastics',
+  },
+  {
+    id: 'fact_dive_zone',
+    triggerKey: 'visit:coral_nursery',
+    text: 'Corals rely on tiny symbiotic algae for food, supporting about a quarter of marine life.',
+    codexId: 'codex_coral_symbiosis',
+  },
+  {
+    id: 'fact_coral_match',
+    triggerKey: 'minigame:coral_match',
+    text: 'Outplanting corals into matching depth and wave conditions gives damaged reefs a foothold.',
+    codexId: 'codex_coral_nurseries',
+  },
+];

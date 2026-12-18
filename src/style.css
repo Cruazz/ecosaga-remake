@@ -1,0 +1,34 @@
+:root {
+  color-scheme: dark;
+  font-family: 'Courier New', monospace;
+  background: #111d32;
+  color: #f3e8d2;
+  font-synthesis: none;
+  text-rendering: geometricPrecision;
+  -webkit-font-smoothing: none;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+html,
+body,
+#game-root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+}
+body {
+  overflow: hidden;
+  background: #111d32;
+}
+#game-root {
+  display: grid;
+  place-items: center;
+}
+canvas {
+  display: block;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}

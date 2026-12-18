@@ -1,0 +1,11 @@
+dist/
+node_modules/
+coverage/
+package-lock.json
+constitution.md
+spec.md
+design.md
+plan.md
+tasks.md
+CREDITS.md
+ASSET_LICENSE.md
